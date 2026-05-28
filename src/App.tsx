@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Cart, Leaf, Package, ShoppingBag, Sparkles, UserCheck } from 'lucide-react'
+import { Leaf, Package, ShoppingBag, ShoppingCart, Sparkles, UserCheck } from 'lucide-react'
 import { products, type Product } from './data/products'
 
 const categories = ['Todos', 'Hojas verdes', 'Frutos', 'Raíces']
@@ -117,7 +117,7 @@ export default function App() {
 
         <aside className="summary-card">
           <div className="summary-header">
-            <Cart size={24} />
+            <ShoppingCart size={24} />
             <h2>Tu carrito</h2>
           </div>
           <div className="cart-badge">
